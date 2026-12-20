@@ -2,34 +2,201 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Batter &amp; Board · The recipe book app for iPhone and iPad</title>
-<meta name="description" content="Batter & Board is a recipe book app for iPhone and iPad from Janderin Studios. Pay once, keep your recipes.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
-<style>
-  :root { --paper: #FBF6EC; --ink: #2A1F17; --muted: #6E5E4C; --tomato: #A63D25; --copper-ink: #7A3F16; }
-  body { margin: 0; background: var(--paper); color: var(--ink);
-         font: 19px/1.55 "Source Sans 3", -apple-system, system-ui, sans-serif; }
-  main { max-width: 680px; margin: 0 auto; padding: 72px 24px; }
-  h1 { font-family: "Fraunces", Georgia, serif; font-weight: 600; font-size: 44px; line-height: 1.1; margin: 0 0 16px; }
-  p { margin: 0 0 16px; }
-  .soon { display: inline-block; margin-top: 8px; padding: 10px 16px; border-radius: 12px;
-          border: 1.5px solid var(--tomato); color: var(--tomato); font-weight: 600; }
-  footer { max-width: 680px; margin: 0 auto; padding: 0 24px 48px; color: var(--muted); font-size: 15px; }
-  a { color: var(--copper-ink); }
-</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Batter &amp; Board — the recipe book for iPhone and iPad</title>
+<meta name="description" content="A warm, easy recipe book for iPhone and iPad. Save recipes, plan the week, build the grocery list and cook with talking timers. Pay once: $6.99, no ads, no subscription.">
+<meta property="og:title" content="Batter &amp; Board">
+<meta property="og:description" content="Every recipe you love, in one good book. For iPhone and iPad.">
+<meta property="og:image" content="https://batterandboardapp.com/images/bb-ipad-recipes.jpg">
+<meta property="og:url" content="https://batterandboardapp.com/">
+<style>body{margin:0;background:#FBF6EC}</style>
 </head>
 <body>
-<main>
-  <h1>Batter &amp; Board</h1>
-  <p>A recipe book for iPhone and iPad: your recipes, synced through your own iCloud, with timers, a grocery list, a family cookbook and recipe sharing.</p>
-  <p>Pay once. No subscription, no ads.</p>
-  <span class="soon">Coming soon to the App Store</span>
-</main>
-<footer>
-  <p>Made by <a href="https://janderinstudios.com">Janderin Studios</a>.</p>
-</footer>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/fraunces@5/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/fraunces@5/700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/source-sans-3@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/source-sans-3@5/600.css">
+<style>
+.bb-page{--walnut:#6D482B;--walnut-dk:#4a301c;--paper:#FBF6EC;--linen:#F1E9DB;--ink:#2A1F17;--muted:#6b5a4c;--tomato:#A63D25;--herb:#4E6B35;--copper:#9C5A2B;
+  font-family:"Source Sans 3",system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;font-size:18px;margin:0 auto;max-width:100%;overflow:hidden}
+.bb-page *{box-sizing:border-box}
+.bb-page h1,.bb-page h2,.bb-page h3{font-family:"Fraunces",Georgia,serif;color:var(--ink);line-height:1.15;margin:0 0 .5em;letter-spacing:-.01em}
+.bb-page p{margin:0 0 1em}
+.bb-page img{display:block;max-width:100%;height:auto}
+.bb-wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+.bb-hero{background:linear-gradient(180deg,var(--walnut-dk),var(--walnut));color:var(--paper);padding:72px 0 0}
+.bb-hero h1{color:var(--paper);font-size:clamp(40px,6vw,68px);font-weight:700;margin-bottom:.25em}
+.bb-hero .bb-tag{font-family:"Fraunces",Georgia,serif;font-size:clamp(22px,2.6vw,30px);color:#f3dcc3;margin-bottom:.6em}
+.bb-hero p.bb-lede{font-size:20px;max-width:640px;color:#f6ecdf}
+.bb-cta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin:28px 0 44px}
+.bb-btn{display:inline-block;background:var(--tomato);color:#fff!important;text-decoration:none!important;font-weight:600;padding:14px 26px;border-radius:12px;font-size:18px}
+.bb-btn:hover{background:#8c3220}
+.bb-price{color:#f3dcc3;font-weight:600}
+.bb-hero-shot{border-radius:18px 18px 0 0;box-shadow:0 -8px 40px rgba(0,0,0,.35);margin:0 auto;width:100%;max-width:1040px}
+.bb-section{padding:72px 0}
+.bb-section.bb-linen{background:var(--linen)}
+.bb-section h2{font-size:clamp(30px,3.6vw,42px);font-weight:700}
+.bb-kicker{font-size:14px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--copper);margin-bottom:.6em}
+.bb-intro{max-width:760px;font-size:20px}
+.bb-split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.bb-split.bb-rev .bb-media{order:-1}
+.bb-phone{max-width:300px;margin:0 auto;border-radius:34px;box-shadow:0 18px 50px rgba(74,48,28,.28)}
+.bb-tablet{border-radius:16px;box-shadow:0 18px 50px rgba(74,48,28,.25)}
+.bb-list{list-style:none;padding:0;margin:0}
+.bb-list li{padding:14px 0;border-bottom:1px solid #e4d8c6}
+.bb-list li:last-child{border-bottom:0}
+.bb-list strong{display:block;font-family:"Fraunces",Georgia,serif;font-size:21px;font-weight:600;color:var(--ink);margin-bottom:2px}
+.bb-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:36px}
+.bb-card{background:var(--paper);border:1px solid #e4d8c6;border-radius:16px;padding:26px}
+.bb-section.bb-linen .bb-card{background:#fffdf8}
+.bb-card h3{font-size:22px;font-weight:600}
+.bb-card p{margin:0;color:var(--muted);font-size:17px}
+.bb-own{background:var(--walnut);color:var(--paper);text-align:center}
+.bb-own h2{color:var(--paper)}
+.bb-own p{max-width:700px;margin:0 auto 1em;color:#f6ecdf;font-size:20px}
+.bb-checks{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:28px 0 34px;padding:0;list-style:none}
+.bb-checks li{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:8px 18px;font-weight:600}
+.bb-fine{font-size:15px!important;color:#e6d3bd!important}
+.bb-fine a{color:#fff}
+@media (max-width:860px){
+  .bb-split{grid-template-columns:1fr;gap:36px}
+  .bb-split.bb-rev .bb-media{order:0}
+  .bb-grid{grid-template-columns:1fr}
+  .bb-section{padding:56px 0}
+  .bb-hero{padding-top:52px}
+}
+</style>
+
+<div class="bb-page">
+
+  <!-- HERO -->
+  <section class="bb-hero">
+    <div class="bb-wrap">
+      <h1>Batter &amp; Board</h1>
+      <p class="bb-tag">Every recipe you love, in one good book.</p>
+      <p class="bb-lede">A warm, easy recipe book for iPhone and iPad. Save your recipes, plan the week, build the grocery list and cook with timers that tell you which pot is ready. Pay once. No ads, no subscription, no account.</p>
+      <div class="bb-cta">
+        <a class="bb-btn" href="#">Coming soon to the App Store</a>
+        <span class="bb-price">$6.99 · one time</span>
+      </div>
+      <img class="bb-hero-shot" src="images/bb-ipad-recipes.jpg" alt="Batter & Board on iPad: the All Recipes list with search, filters and an A to Z jump bar" loading="eager" width="1800" height="1349">
+    </div>
+  </section>
+
+  <!-- WHY -->
+  <section class="bb-section">
+    <div class="bb-wrap">
+      <div class="bb-kicker">Why we built it</div>
+      <h2>Recipes should outlast the app they live in.</h2>
+      <div class="bb-intro">
+        <p>Recipe cards fade. Websites bury the recipe under ten paragraphs. Apps vanish from the App Store and take your collection with them. We know, because ours did.</p>
+        <p>Batter &amp; Board keeps your recipes on your own iPhone and iPad and syncs them through your own iCloud. No servers of ours in the middle. Your cookbook stays yours.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- GET RECIPES IN -->
+  <section class="bb-section bb-linen">
+    <div class="bb-wrap bb-split">
+      <div>
+        <div class="bb-kicker">Fill your book</div>
+        <h2>Every recipe in, without the retyping.</h2>
+        <ul class="bb-list">
+          <li><strong>Scan Grandma's card</strong>Point the camera at a handwritten or printed card. Batter &amp; Board reads it, sorts it into ingredients and steps, and lets you check every line before anything saves.</li>
+          <li><strong>Grab it from the web</strong>Import from popular recipe sites in the built-in browser, or straight from Safari's Share button. The photo, source and link come along.</li>
+          <li><strong>Type it fast</strong>Amount wheels and one-tap units make hand entry quick. Split a recipe into stages like "For the dough" and "For the topping."</li>
+          <li><strong>Moving from MyRecipeBook?</strong>Bring your whole library across: recipes, photos, notes, favorites and your queue.</li>
+        </ul>
+      </div>
+      <div class="bb-media">
+        <img class="bb-phone" src="images/bb-iphone-recipes.jpg" alt="Batter & Board on iPhone: the All Recipes list with favorite, queue and grocery buttons on every recipe" loading="lazy" width="800" height="1738">
+      </div>
+    </div>
+  </section>
+
+  <!-- COOK -->
+  <section class="bb-section">
+    <div class="bb-wrap">
+      <div class="bb-kicker">In the kitchen</div>
+      <h2>Built for flour on your fingers.</h2>
+      <p class="bb-intro">Ingredients and directions sit side by side on iPad, with the times you need right on the step. Tap a timer, set the oven and keep going.</p>
+      <img class="bb-tablet" src="images/bb-ipad-recipe.jpg" alt="A recipe on iPad with ingredients beside numbered directions, timer buttons and an oven temperature tag" loading="lazy" width="1800" height="1349">
+      <div class="bb-grid">
+        <div class="bb-card"><h3>Timers that talk</h3><p>Start a timer from any step. Run several at once, see the countdown on your Lock Screen, and hear a voice say which timer is done, even with the phone on Silent.</p></div>
+        <div class="bb-card"><h3>Step-by-step mode</h3><p>One step at a time in big, clear type, with that stage's ingredients right there. Easy to read from across the counter.</p></div>
+        <div class="bb-card"><h3>Scale any recipe</h3><p>Halve it, triple it or scale to the number of servings. Amounts show as real fractions, and the original is always there to check.</p></div>
+        <div class="bb-card"><h3>Kitchen converter</h3><p>Cups to grams for common baking staples, plus volume, weight and oven temperatures, all shown at once.</p></div>
+        <div class="bb-card"><h3>Read it your way</h3><p>Make recipe text bigger or smaller right in the app, on top of your iPhone's own setting.</p></div>
+        <div class="bb-card"><h3>Notes and print</h3><p>Jot down tweaks and who loved it. Print a clean copy for the binder or the fridge.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FIND -->
+  <section class="bb-section bb-linen">
+    <div class="bb-wrap bb-split bb-rev">
+      <div>
+        <div class="bb-kicker">Find it fast</div>
+        <h2>"What can I make?" Ask your cookbook.</h2>
+        <ul class="bb-list">
+          <li><strong>Cook from what you have</strong>Tell it what's in the fridge and what to leave out. It knows food families, so "no nuts" covers pecans and walnuts but not nutmeg.</li>
+          <li><strong>Filters that fit real life</strong>Favorites, categories, Ready in 30 minutes or less, and a Queue for the recipes you mean to try.</li>
+          <li><strong>Surprise me</strong>Stuck in a dinner rut? Let the book pick.</li>
+          <li><strong>A to Z in one swipe</strong>Search, or slide down the letter bar to jump straight to the Z's.</li>
+        </ul>
+      </div>
+      <div class="bb-media">
+        <img class="bb-phone" src="images/bb-iphone-recipe.jpg" alt="A recipe on iPhone showing its photo, prep and cook times, yield and buttons to edit, favorite and add to the grocery list" loading="lazy" width="800" height="1738">
+      </div>
+    </div>
+  </section>
+
+  <!-- PLAN & SHOP -->
+  <section class="bb-section">
+    <div class="bb-wrap bb-split">
+      <div>
+        <div class="bb-kicker">Plan and shop</div>
+        <h2>From "what's for dinner" to the checkout lane.</h2>
+        <ul class="bb-list">
+          <li><strong>Weekly meal plan</strong>Breakfast, lunch and dinner for the week. Send the whole week to your grocery list in one tap, or share it as text or PDF.</li>
+          <li><strong>A grocery list that knows the store</strong>Items sort by aisle, and you set the aisle order for each store you shop. Two recipes calling for butter? You get one line.</li>
+          <li><strong>Take it with you</strong>Send the list to Apple Reminders, share it as text or print it.</li>
+        </ul>
+      </div>
+      <div class="bb-media">
+        <img class="bb-phone" src="images/bb-iphone-meal-plan.jpg" alt="The weekly meal plan on iPhone with breakfast, lunch and dinner for each day and an Add to grocery list button" loading="lazy" width="800" height="1738">
+      </div>
+    </div>
+  </section>
+
+  <!-- SHARE -->
+  <section class="bb-section bb-linen">
+    <div class="bb-wrap">
+      <div class="bb-kicker">Share the good stuff</div>
+      <h2>One family cookbook. Everyone's recipes.</h2>
+      <p class="bb-intro">Start a Family Cookbook and invite the people you cook with through iCloud. Everyone can add and edit, and changes show up on every device. Favorites and notes stay personal, and anyone can hide a recipe they'll never make.</p>
+      <div class="bb-grid">
+        <div class="bb-card"><h3>Family Cookbook</h3><p>A shared collection for the whole family, synced through iCloud. Move a recipe back to your own book any time.</p></div>
+        <div class="bb-card"><h3>Send a recipe</h3><p>Share by Messages, Mail or AirDrop. Friends with the app add it in one tap. Friends without it still get the full recipe on a web page.</p></div>
+        <div class="bb-card"><h3>Your notes, your call</h3><p>Personal notes only go along when you choose to include them.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAY ONCE -->
+  <section class="bb-section bb-own">
+    <div class="bb-wrap">
+      <h2>Pay once. Own it.</h2>
+      <p>Batter &amp; Board is $6.99, one time. Like a board game on the shelf, you buy it and it's yours. No ads, no subscription, no in-app purchases, no account to create.</p>
+      <ul class="bb-checks">
+        <li>No ads</li><li>No subscription</li><li>No account</li><li>Syncs with your iCloud</li><li>iPhone &amp; iPad</li>
+      </ul>
+      <a class="bb-btn" href="#">Coming soon to the App Store</a>
+      <p class="bb-fine" style="margin-top:28px">Made by <a href="https://janderinstudios.com">Janderin Studios</a>. Questions? <a href="mailto:founder@janderinstudios.com">founder@janderinstudios.com</a> · <a href="/privacy">Privacy</a></p>
+    </div>
+  </section>
+
+</div>
+
 </body>
 </html>
